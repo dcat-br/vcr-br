@@ -9,7 +9,7 @@
     <dct:title xml:lang="pt-BR">Vocabulário Controlado de Licença de Uso (VCR-LU) - DCAT-BR</dct:title>
     <dct:description xml:lang="pt-BR">Vocabulário SKOS para descrever licenças de uso aplicadas a distribuições de dados em catálogos de dados públicos no Brasil. Inclui licenças Creative Commons e Open Data Commons.</dct:description>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-12-11</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-12-11</dct:modified>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-02</dct:modified>
     <dct:language>pt-BR</dct:language>
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dct:publisher rdf:resource="https://dcat-br.github.io/dcat-br/docs/"/>
@@ -72,6 +72,16 @@
     <skos:definition xml:lang="en">Public Domain Dedication and License (PDDL) version 1.0. Dedication to the public domain for data, allowing use, modification and distribution without restrictions.</skos:definition>
     <dct:source rdf:resource="https://opendatacommons.org/licenses/pddl/1-0/"/>
     <rdfs:seeAlso rdf:resource="https://opendatacommons.org/licenses/pddl/"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="https://dcat-br.github.io/vcr-br/VCR-LU/esquema/nao-se-aplica">
+    <skos:inScheme rdf:resource="https://dcat-br.github.io/vcr-br/VCR-LU/esquema"/>
+    <skos:topConceptOf rdf:resource="https://dcat-br.github.io/vcr-br/VCR-LU/esquema"/>
+    <skos:prefLabel xml:lang="pt-BR">Não se aplica</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Not applicable</skos:prefLabel>
+    <skos:notation>nao-se-aplica</skos:notation>
+    <skos:definition xml:lang="pt-BR">Indica que não se aplica uma licença de uso específica para a distribuição de dados.</skos:definition>
+    <skos:definition xml:lang="en">Indicates that a specific license does not apply to the data distribution.</skos:definition>
   </skos:Concept>
 
 </rdf:RDF>
