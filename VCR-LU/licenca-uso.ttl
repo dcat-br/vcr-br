@@ -7,7 +7,7 @@
   dct:title "Vocabulário Controlado de Licença de Uso (VCR-LU) - DCAT-BR"@pt-BR ;
   dct:description "Vocabulário SKOS para descrever licenças de uso aplicadas a distribuições de dados em catálogos de dados públicos no Brasil. Inclui licenças Creative Commons e Open Data Commons."@pt-BR ;
   dct:issued "2025-12-11"^^xsd:date ;
-  dct:modified "2025-12-11"^^xsd:date ;
+  dct:modified "2026-12-02"^^xsd:date ;
   dct:language "pt-BR" ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:publisher <https://dcat-br.github.io/dcat-br/docs/> ;
@@ -71,3 +71,12 @@
   dct:source <https://opendatacommons.org/licenses/pddl/1-0/> ;
   rdfs:seeAlso <https://opendatacommons.org/licenses/pddl/> .
 
+# Não se aplica (sem licença de uso)
+<https://dcat-br.github.io/vcr-br/VCR-LU/esquema/nao-se-aplica> a skos:Concept ;
+  skos:inScheme <https://dcat-br.github.io/vcr-br/VCR-LU/esquema> ;
+  skos:topConceptOf <https://dcat-br.github.io/vcr-br/VCR-LU/esquema> ;
+  skos:prefLabel "Não se aplica"@pt-BR ;
+  skos:prefLabel "Not applicable"@en ;
+  skos:notation "nao-se-aplica" ;
+  skos:definition "Indica que não se aplica uma licença de uso específica para a distribuição de dados."@pt-BR ;
+  skos:definition "Indicates that a specific license does not apply to the data distribution."@en . 
